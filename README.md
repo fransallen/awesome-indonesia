@@ -125,6 +125,7 @@ Daftar produk, proyek, acara dan sumber daya lainnya yang dibuat oleh developer 
 - [BagiRata](https://bagirata.id/) - Platform subsidi silang untuk membantu kondisi finansial para pekerja yang terkena dampak ekonomi di tengah ketidakpastian pandemi COVID-19.
 - [Bantu Sumsel](https://bantu.sumsel.co/) - Platform bantu warga untuk warga sumsel yang terdampak pandemi Covid-19.
 - [Karyakarsa](https://karyakarsa.com/) - Platform yang memudahkan kreator mendapatkan dukungan finansial secara langsung dari fans.
+- [LokerDollar](https://lokerdollar.com/id) - LokerDollar adalah papan lowongan kerja remote bergaji USD untuk talenta Indonesia, dengan data gaji per posisi dan panduan untuk perusahaan yang merekrut talenta Indonesia.
 - [SlashApi](https://slashapi.com/) - SlashApi is a web platform to build REST APIs fast without having to write any code yourself. SlashApi connects with all common apps and tools that you use every day.
 - [Supersewa](https://supersewa.com/) - Sebuah SaaS penyewaan alat-alat kebutuhan.
 - [Unlimited App](https://unlimited-app.com/) - Platform yang memudahkan para desainer untuk saling berbagi dan menawarkan jasa desain untuk siapapun.
