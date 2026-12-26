@@ -127,7 +127,7 @@ Daftar produk, proyek, acara dan sumber daya lainnya yang dibuat oleh developer 
 - [Karyakarsa](https://karyakarsa.com/) - Platform yang memudahkan kreator mendapatkan dukungan finansial secara langsung dari fans.
 - [SlashApi](https://slashapi.com/) - SlashApi is a web platform to build REST APIs fast without having to write any code yourself. SlashApi connects with all common apps and tools that you use every day.
 - [Supersewa](https://supersewa.com/) - Sebuah SaaS penyewaan alat-alat kebutuhan.
-- [SuperToken](https://std.ai.id) - SuperToken adalah prepaid AI API untuk developer di Indonesia, dengan satu kunci yang kompatibel dengan OpenAI dan tanpa langganan.
+- [SuperToken](https://supertoken.id) - SuperToken adalah prepaid AI API untuk developer di Indonesia, dengan satu kunci yang kompatibel dengan OpenAI dan tanpa langganan.
 - [Unlimited App](https://unlimited-app.com/) - Platform yang memudahkan para desainer untuk saling berbagi dan menawarkan jasa desain untuk siapapun.
 
 ## Testing
