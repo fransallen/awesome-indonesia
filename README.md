@@ -112,6 +112,7 @@ Daftar produk, proyek, acara dan sumber daya lainnya yang dibuat oleh developer 
 - [Cosmopass](https://cosmopass.xyz) - Web-based open source passphrase generator for multiple languages, including Indonesian. 
 - [Covid-19 API](https://github.com/mathdroid/covid-19-api) - COVID-19 global data (from JHU CSSE for now) as-a-service.
 - [Daftar API Lokal Indonesia](https://github.com/farizdotid/DAFTAR-API-LOKAL-INDONESIA) - Berisi API tentang Data Indonesia ataupun API yang dibuat oleh developer Indonesia.
+- [9RouterX](https://github.com/yanstd888/9routerx) - 9RouterX adalah gateway LLM self-hosted dalam satu binary Go (MIT) untuk Claude Code, Codex, Cursor, dan Cline, dengan 416 entri provider, 248 model gratis terkatalog, auto-failover, dan budget per API key.
 - [Gembok Authenticator](https://github.com/rioastamal/gembok) - Browser based 2FA alternative to Google Authenticator.
 - [giscus](https://giscus.app) - A comments system powered by GitHub Discussions that works on any website, static or dynamic.
 - [Gramatika](https://gramatika.app/) - Asisten menulis Bahasa Indonesia baku dan KBBI di peramban (browser) dan aplikasi ponsel.
